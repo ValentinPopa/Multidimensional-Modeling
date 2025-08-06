@@ -1,0 +1,8 @@
+CREATE TABLE geography_dim (
+    "REGION_ID"             VARCHAR2(120),
+    "REGION_NAME"           VARCHAR2(100),
+    "COUNTRY_ID"            VARCHAR2(2),
+    "COUNTRY_NAME"          VARCHAR2(120),
+    "STATE_PROVINCE_ID"     VARCHAR2(120),
+    "STATE_PROVINCE_NAME"   VARCHAR2(400)
+);

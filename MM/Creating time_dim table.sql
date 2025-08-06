@@ -1,0 +1,17 @@
+CREATE TABLE time_dim (
+    "MONTH_ID"           VARCHAR2(30),
+    "MONTH_NAME"         VARCHAR2(40),
+    "MONTH_LONG_NAME"    VARCHAR2(30),
+    "MONTH_END_DATE"     DATE,
+    "MONTH_OF_QUARTER"   NUMBER,
+    "MONTH_OF_YEAR"      INTEGER,
+    "QUARTER_ID"         VARCHAR2(30),
+    "QUARTER_NAME"       VARCHAR2(40),
+    "QUARTER_END_DATE"   DATE,
+    "QUARTER_OF_YEAR"    NUMBER,
+    "SEASON"             VARCHAR2(10),
+    "SEASON_ORDER"       NUMBER,
+    "YEAR_ID"            VARCHAR2(30),
+    "YEAR_NAME"          VARCHAR2(40),
+    "YEAR_END_DATE"      DATE
+);

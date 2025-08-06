@@ -1,0 +1,7 @@
+CREATE OR REPLACE HIERARCHY time_hier
+  CLASSIFICATION caption VALUE 'CALENDAR'
+  CLASSIFICATION description VALUE 'CALENDAR'
+USING time_attr_dim
+ (month CHILD OF
+ quarter CHILD OF
+ year);
